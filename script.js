@@ -13,15 +13,11 @@ let colors = [
   "OrangeRed", "Orchid", "PaleGoldenRod", "PaleGreen", "PaleTurquoise", "PaleVioletRed", "PapayaWhip", "PeachPuff", "Peru", "Plum"
 ];
 let iterator = 0;
-  Mainbutton.style.border='5px solid black'
 
 Mainbutton.addEventListener('click', () => {
   MainBody.style.backgroundColor = colors[iterator];
   Mainbutton.innerText = colors[iterator]
-  Mainbutton.style.backgroundColor = 'green'
-  //Mainbutton.style.border=colors[iterator]
-
-  //Mainbutton.style.border=colors[iterator]
+  Mainbutton.style.backgroundColor = 'rgba(189, 181, 181, 0.54)'
   if (iterator >= colors.length) {
     iterator = 0;
   }
